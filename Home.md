@@ -4,8 +4,6 @@ along with row templates, multiple grouping strategies, DAX like calculations, b
 <p>In this example,a basic grid is created using Spread.Views without defining any columns. Spread.Views generated columns automatically as&nbsp;shown
 below:</p>
 
-<p>&nbsp;<img style="WIDTH: 586px; HEIGHT: 411px" border="0" alt="" src="images/basic1.PNG" width="524" height="411" /></p>
-
 <h3>Use the following steps to add a basic grid to a browser page.</h3>
 
 <ol>
